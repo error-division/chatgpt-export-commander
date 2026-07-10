@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="hero.png" alt="ChatGPT Export Commander" width="100%">
+</p>
+
 # ChatGPT Export Commander™
 
 > Transform conversations into operational intelligence.
