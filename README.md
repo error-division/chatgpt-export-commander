@@ -64,8 +64,10 @@ Privacy is a core design principle.
 ## Downloads
 
 Firefox Add-ons
+https://addons.mozilla.org/en-US/firefox/addon/chatgpt-export-commander/
 
 Chrome Web Store
+https://chromewebstore.google.com/detail/chatgpt-export-commander/fnfjlhffgpgninjcnggkmgbjkdiojkoh
 
 Official Website
 
